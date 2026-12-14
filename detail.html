@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Anime - AniVerse</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="./index.html" class="brand">AniVerse</a>
+    <nav class="nav-pill" aria-label="Navigasi utama">
+      <a href="./index.html">Beranda</a>
+      <a href="./index.html#katalog">Katalog</a>
+    </nav>
+  </header>
+
+  <main class="detail-page">
+    <a href="./index.html#katalog" class="back">&larr; Kembali ke katalog</a>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <article id="detail"></article>
+  </main>
+
+  <footer class="footer">
+    <p>Data dari <a href="https://anilist.co" target="_blank" rel="noopener">AniList API</a>. Dibuat untuk tugas web frontend.</p>
+  </footer>
+
+  <script type="module" src="/src/js/detail.js"></script>
+</body>
+</html>

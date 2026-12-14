@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniVerse - Jelajahi Anime</title>
+  <meta name="description" content="Cari dan jelajahi ribuan anime lengkap dengan skor, genre, dan sinopsis." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="./index.html" class="brand">AniVerse</a>
+    <nav class="nav-pill" aria-label="Navigasi utama">
+      <a href="./index.html" class="active">Beranda</a>
+      <a href="#katalog" id="nav-catalog">Katalog</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Temukan anime<br />favoritmu.</h1>
+        <p>Cari judul, filter berdasarkan genre, dan lihat detail lengkapnya.</p>
+        <form id="search-form" class="search" role="search">
+          <input type="search" id="search-input" placeholder="Cari anime, misalnya Naruto" autocomplete="off" aria-label="Cari anime" />
+          <button type="submit" class="btn">Cari</button>
+        </form>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob blob-a"></div>
+        <div class="blob blob-b"></div>
+      </div>
+    </section>
+
+    <section id="katalog" class="catalog">
+      <div class="catalog-head">
+        <h2 id="catalog-title">Anime populer</h2>
+        <p id="catalog-count" class="muted"></p>
+      </div>
+
+      <div id="genre-filter" class="chips" aria-label="Filter genre"></div>
+
+      <div id="grid" class="grid"></div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div class="more-wrap">
+        <button id="load-more" class="btn" hidden>Muat lebih banyak</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Data dari <a href="https://anilist.co" target="_blank" rel="noopener">AniList API</a>. Dibuat untuk tugas web frontend.</p>
+  </footer>
+
+  <script type="module" src="/src/js/home.js"></script>
+</body>
+</html>
